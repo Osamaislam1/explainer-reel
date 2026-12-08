@@ -1,0 +1,14 @@
+node_modules/
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+.mixcheck/
+.check*
+.mix-report.txt
+.voice*
+.render.log
+design/src/
+design/snap/
+renders/
+*.key
+reel-settings.json

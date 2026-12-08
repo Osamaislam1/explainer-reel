@@ -1,0 +1,12 @@
+{
+  "note": "Read by scripts/el-sound.mjs (ElevenLabs, uses credits). Effects land in assets/sfx/el/<name>.mp3 and are cued as \"el/<name>\". Say what the sound is, how close it is, and \"starts immediately\".",
+  "effects": [],
+  "effectsExample": [
+    { "name": "map-pin", "prompt": "map pin pushed into a paper map on cork board, single crisp tap", "seconds": 0.5 }
+  ],
+  "music": {
+    "prompt": "",
+    "promptExample": "Curious, warm documentary underscore. Marimba and nylon guitar plucks, soft upright bass, light brushed percussion. 104 bpm, steady energy, starts immediately, no big drops, no vocals, instrumental, leaves room for narration.",
+    "seconds": 60
+  }
+}

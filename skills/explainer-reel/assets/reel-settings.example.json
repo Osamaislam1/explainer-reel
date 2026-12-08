@@ -1,0 +1,26 @@
+{
+  "brand": "YOUR CHANNEL",
+  "hashtag": "yourchannel",
+  "audience": "Who watches, and which units and spelling they use",
+  "userAgent": "YourChannelResearch/1.0 (educational video)",
+  "ffmpegDir": "",
+  "hyperframesPython": "",
+  "whisperPython": "",
+  "edgePython": "",
+  "extraSfxDir": "",
+  "elevenLabsKeyFile": ".elevenlabs.key",
+  "voice": {
+    "provider": "kokoro",
+    "name": "Kokoro am_liam",
+    "kokoroVoice": "am_liam",
+    "kokoroSpeed": 1.12,
+    "edgeVoice": "en-US-AndrewNeural",
+    "edgeRate": "+5%",
+    "elevenLabsVoiceId": "",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.08,
+    "stability": 0.45,
+    "similarity": 0.8,
+    "style": 0.3
+  }
+}

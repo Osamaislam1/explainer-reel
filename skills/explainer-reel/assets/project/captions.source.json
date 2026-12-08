@@ -1,0 +1,7 @@
+{
+  "note": "One entry per voice line, same ids as ORDER in project.config.mjs. text is captioned; at is written by scripts/timing.mjs. {display|spoken} shows display on screen, for example {1,700|seventeen hundred}.",
+  "lines": [
+    { "id": "hook", "at": 0.05, "text": "The hook line goes here." },
+    { "id": "cta", "at": 0, "text": "So which would you pick: this one, or that one?" }
+  ]
+}
